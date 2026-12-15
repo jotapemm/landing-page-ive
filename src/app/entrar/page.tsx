@@ -5,7 +5,7 @@ import { Vazio } from "@/componentes/telas/Vazio";
 import css from "./entrada.module.css";
 
 /*
- * A entrada da I.V.E.
+ * A entrada da ive.
  *
  * Página solta: sem cabeçalho e sem rodapé, como a do Claude. Quem chega
  * aqui veio fazer uma coisa só, e menu ao redor é convite para sair.
@@ -16,9 +16,9 @@ import css from "./entrada.module.css";
  */
 
 export const metadata: Metadata = {
-  title: "Entrar — I.V.E",
+  title: "Entrar — ive",
   description:
-    "Entre na I.V.E. É da sua conta que ela tira o seu nome — você não vai precisar dizer.",
+    "Entre na ive. É da sua conta que ela tira o seu nome — você não vai precisar dizer.",
 };
 
 export default function Entrar() {
@@ -40,7 +40,7 @@ export default function Entrar() {
 
           <h1 className={css.titulo}>Entre para começar</h1>
           <p className={css.sub}>
-            É da sua conta que a I.V.E tira o seu nome — ela não vai precisar
+            É da sua conta que a ive tira o seu nome — ela não vai precisar
             perguntar.
           </p>
 
