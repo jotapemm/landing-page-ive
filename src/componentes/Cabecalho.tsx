@@ -82,8 +82,7 @@ export function Cabecalho() {
           o círculo carrega e onde o degradê mora:
 
           Entrar é `claro` — branco cheio, e o círculo que inunda é o
-          ROXO. O texto não precisa de span: ele só inverte para branco
-          junto com a setinha.
+          ROXO. O texto não precisa de span: ele só inverte para branco.
 
           "Teste a I.V.E" é `forte` — fundo escuro e o círculo é BRANCO,
           então ali o degradê está no TEXTO, que vai de branco a roxo
@@ -92,11 +91,9 @@ export function Cabecalho() {
           ficarem iguais sem repetir marcação.
         */}
         <div className={css.direita}>
-          <button className="botao claro" onMouseMove={seguirPonteiro}>
-            <span className="gradient-color">
-              Entrar <span aria-hidden="true">∨</span>
-            </span>
-          </button>
+          <a className="botao claro" href="/entrar" onMouseMove={seguirPonteiro}>
+            <span className="gradient-color">Entrar</span>
+          </a>
           <BotaoIVE novaAba>Teste a I.V.E <span aria-hidden="true">↗</span></BotaoIVE>
         </div>
       </div>
