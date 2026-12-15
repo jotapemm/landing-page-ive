@@ -1,0 +1,158 @@
+/*
+ * Três colunas: o cartão, a linha, o espaço.
+ *
+ * `1fr 1px 1fr` e não `1fr 1fr` com borda: a linha vira uma coluna de
+ * verdade, então ela não depende de qual vizinho ganha a borda nem some
+ * quando um dos lados muda de fundo.
+ */
+.tela {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  /* dvh e não vh: no celular a barra de endereço some ao rolar, e com vh
+     a tela nasceria mais alta que o visível. */
+  min-height: 100dvh;
+}
+
+/* --- lado do cartão ---------------------------------------------------- */
+
+.lado {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 72px 28px 48px;
+}
+
+.voltar {
+  position: absolute;
+  top: 26px;
+  left: 28px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12.5px;
+  color: var(--apagado);
+  transition: color 0.18s ease;
+}
+
+.voltar:hover {
+  color: var(--texto);
+}
+
+.voltar:focus-visible {
+  outline: 2px solid var(--acento-claro);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.miolo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.logo {
+  margin-bottom: 14px;
+}
+
+.titulo {
+  margin: 0;
+  font-size: clamp(1.5rem, 3.4vw, 2.1rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.sub {
+  margin: 0 0 8px;
+  max-width: 34ch;
+  font-size: 13.5px;
+  line-height: 1.55;
+  text-align: center;
+  color: var(--fraco);
+}
+
+/* --- a linha ----------------------------------------------------------- */
+
+/*
+ * Some nas pontas em vez de bater no topo e no rodapé: linha cheia corta a
+ * tela em dois cartazes, e a ideia aqui é separar, não partir.
+ */
+.divisor {
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    var(--borda) 14%,
+    var(--borda) 86%,
+    transparent
+  );
+}
+
+/* --- lado do espaço ---------------------------------------------------- */
+
+.espaco {
+  position: relative;
+  overflow: hidden;
+  /* O gradiente é o que aparece se a GPU faltar: o Vazio se esconde
+     sozinho nesse caso, e o painel continua sendo espaço escuro. */
+  background:
+    radial-gradient(
+      62% 52% at 50% 46%,
+      color-mix(in srgb, var(--acento) 16%, transparent),
+      transparent 72%
+    ),
+    #05050b;
+}
+
+.vazio {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* --- estreito ---------------------------------------------------------- */
+
+/*
+ * Abaixo de 900px o espaço vira uma faixa em cima e a linha deita.
+ * Empilhar mantendo o canvas inteiro empurraria o cartão para fora da
+ * primeira tela, que é justamente o que a pessoa veio fazer aqui.
+ */
+@media (max-width: 900px) {
+  .tela {
+    grid-template-columns: 1fr;
+    grid-template-rows: 34dvh 1px 1fr;
+  }
+
+  .divisor {
+    background: linear-gradient(
+      to right,
+      transparent,
+      var(--borda) 14%,
+      var(--borda) 86%,
+      transparent
+    );
+  }
+
+  .espaco {
+    order: -1;
+  }
+
+  .lado {
+    padding: 34px 20px 44px;
+  }
+
+  .voltar {
+    top: auto;
+    bottom: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
