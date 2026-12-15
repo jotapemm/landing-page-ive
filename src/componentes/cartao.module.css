@@ -38,14 +38,11 @@
   border-color: color-mix(in srgb, var(--fundo) 68%, var(--texto));
 }
 
-/* O espaço do logo oficial. Medida final, conteúdo nenhum — ver o
-   comentário no CartaoEntrada.tsx. */
+/* Ícone do provedor. */
 .marca {
   width: 17px;
   height: 17px;
   flex: none;
-  border-radius: 4px;
-  background: color-mix(in srgb, var(--texto) 14%, transparent);
 }
 
 /* --- separador -------------------------------------------------------- */
