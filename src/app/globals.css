@@ -478,3 +478,13 @@ textarea:focus-visible {
   width: 100%;
   height: 100%;
 }
+
+/* A marca dentro de um botão: na linha do texto, branca em repouso e roxa
+   quando o círculo branco passa por baixo. O degradê do texto não pinta SVG. */
+.botao .marca {
+  display: inline-block;
+}
+
+.botao:hover .marca {
+  color: var(--acento);
+}
