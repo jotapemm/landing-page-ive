@@ -55,7 +55,7 @@ export function CaixaPergunta() {
           }}
           placeholder="Como posso te ajudar?"
           rows={1}
-          aria-label="Escreva sua pergunta para o I.V.E"
+          aria-label="Escreva sua pergunta para o ive."
         />
         <div className={css.pe}>
           <span className={css.marca} aria-hidden="true">
@@ -66,7 +66,7 @@ export function CaixaPergunta() {
               className={css.enviar}
               onClick={mandar}
               disabled={!texto.trim()}
-              aria-label="Abrir o I.V.E com esta pergunta"
+              aria-label="Abrir o ive. com esta pergunta"
             >
               ↑
             </button>
