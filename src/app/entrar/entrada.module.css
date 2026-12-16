@@ -69,15 +69,6 @@
   text-wrap: balance;
 }
 
-.sub {
-  margin: 0 0 8px;
-  max-width: 34ch;
-  font-size: 13.5px;
-  line-height: 1.55;
-  text-align: center;
-  color: var(--fraco);
-}
-
 /* --- a linha ----------------------------------------------------------- */
 
 /*

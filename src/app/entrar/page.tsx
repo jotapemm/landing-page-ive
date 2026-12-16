@@ -18,7 +18,7 @@ import css from "./entrada.module.css";
 export const metadata: Metadata = {
   title: "Entrar — ive",
   description:
-    "Entre na ive. É da sua conta que ela tira o seu nome — você não vai precisar dizer.",
+    "Entre na ive.",
 };
 
 export default function Entrar() {
@@ -39,10 +39,6 @@ export default function Entrar() {
           </div>
 
           <h1 className={css.titulo}>Entre para começar</h1>
-          <p className={css.sub}>
-            É da sua conta que a ive tira o seu nome — ela não vai precisar
-            perguntar.
-          </p>
 
           <CartaoEntrada />
         </div>
