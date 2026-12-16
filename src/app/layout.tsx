@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Anton, JetBrains_Mono } from "next/font/google";
+import { Anton, Archivo, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 
 /*
@@ -22,6 +22,9 @@ const anton = Anton({
   variable: "--fonte-logo",
   display: "swap",
 });
+
+// Só a marca da iPEX usa a Archivo (ver MarcaIpex.tsx).
+const archivo = Archivo({ subsets: ["latin"], weight: "800", variable: "--fonte-marca" });
 
 export const metadata: Metadata = {
   title: "iPEX. — ive.",
@@ -46,7 +49,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="pt-BR" className={`${mono.variable} ${anton.variable}`}>
+    <html lang="pt-BR" className={`${mono.variable} ${anton.variable} ${archivo.variable}`}>
       <body>
         {/*
           Sem JS não há IntersectionObserver, e os blocos com `.revela`
