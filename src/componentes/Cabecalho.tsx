@@ -14,6 +14,7 @@ import { enderecoDoIVE } from "@/lib/ive";
 import css from "./cabecalho.module.css";
 import { BotaoIVE, seguirPonteiro } from "./BotaoIVE";
 import { Marca } from "./Marca";
+import { MarcaIpex } from "./MarcaIpex";
 
 /** A partir de quantos px de rolagem o cabeçalho ganha fundo e borda. */
 const LIMIAR = 24;
@@ -33,16 +34,8 @@ export function Cabecalho() {
   return (
     <header className={`${css.cabecalho} ${rolou ? css.rolou : ""}`}>
       <div className={`container ${css.linha}`}>
-        {/*
-          O "I" e o "." saem em roxo animado; "DEA" fica na cor do texto.
-          São três nós e não um por necessidade: `background-clip: text`
-          pinta o elemento INTEIRO, então cada trecho de cor precisa da
-          própria caixa. O texto lido em voz alta continua sendo "iPEX."
-          porque os spans não quebram a palavra.
-        */}
         <a href="#topo" className={css.marca}>
-          <span className="acento gradient-color">i</span>PEX
-          <span className="acento gradient-color">.</span>
+          <MarcaIpex />
         </a>
 
         {/*
@@ -95,7 +88,7 @@ export function Cabecalho() {
           <a className="botao claro" href="/entrar" onMouseMove={seguirPonteiro}>
             <span className="gradient-color">Entrar</span>
           </a>
-          <BotaoIVE novaAba>Teste a <Marca altura="1em" /> <span aria-hidden="true">↗</span></BotaoIVE>
+          <BotaoIVE novaAba>Teste a <Marca altura="0.8em" /> <span aria-hidden="true">↗</span></BotaoIVE>
         </div>
       </div>
     </header>
