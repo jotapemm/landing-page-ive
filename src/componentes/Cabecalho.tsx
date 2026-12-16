@@ -11,6 +11,7 @@
 
 import { useEffect, useState } from "react";
 import { enderecoDoIVE } from "@/lib/ive";
+import { IPEX_URL } from "@/lib/ipex";
 import css from "./cabecalho.module.css";
 import { BotaoIVE, seguirPonteiro } from "./BotaoIVE";
 import { Marca } from "./Marca";
@@ -34,7 +35,7 @@ export function Cabecalho() {
   return (
     <header className={`${css.cabecalho} ${rolou ? css.rolou : ""}`}>
       <div className={`container ${css.linha}`}>
-        <a href="#topo" className={css.marca}>
+        <a href={IPEX_URL} className={css.marca}>
           <MarcaIpex />
         </a>
 
