@@ -101,7 +101,7 @@
 
 .sugestao {
   border: 1px solid var(--borda);
-  border-radius: 999px;
+  border-radius: 0;
   background: color-mix(in srgb, var(--item) 10%, transparent);
   padding: 6px 13px;
   font-size: 12px;

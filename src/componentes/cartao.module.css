@@ -23,7 +23,7 @@
   width: 100%;
   padding: 11px 16px;
   border: 1px solid var(--borda);
-  border-radius: 9px;
+  border-radius: 0;
   background: var(--item);
   color: var(--texto);
   font-size: 13.5px;
@@ -98,7 +98,7 @@
   width: 100%;
   padding: 11px 16px;
   border: 0;
-  border-radius: 9px;
+  border-radius: 0;
   background: #f4f4f9;
   color: #0d0d15;
   font-size: 13.5px;
