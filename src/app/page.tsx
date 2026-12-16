@@ -153,7 +153,7 @@ export default function Pagina() {
                 Ele responde, mostra o que fez e espera a sua ordem para o
                 resto.
               </p>
-              <BotaoIVE className={css.botaoGrande}>Teste a <Marca altura="1em" /> <span aria-hidden="true">↗</span></BotaoIVE>
+              <BotaoIVE className={css.botaoGrande}>Teste a <Marca altura="0.8em" /> <span aria-hidden="true">↗</span></BotaoIVE>
             </Revela>
           </div>
         </section>
