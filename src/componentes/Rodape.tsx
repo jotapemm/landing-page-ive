@@ -10,7 +10,7 @@ const COLUNAS = [
   {
     titulo: "Produto",
     itens: [
-      { rotulo: "I.V.E", href: enderecoDoIVE() },
+      { rotulo: "ive", href: enderecoDoIVE() },
       { rotulo: "Preços" },
       { rotulo: "Mudanças" },
     ],
@@ -20,7 +20,7 @@ const COLUNAS = [
     itens: [{ rotulo: "Sobre o modelo" }, { rotulo: "Segurança" }],
   },
   {
-    titulo: "IDEA.",
+    titulo: "iPEX.",
     itens: [{ rotulo: "Contato" }, { rotulo: "Termos" }],
   },
 ];
@@ -30,7 +30,7 @@ export function Rodape() {
     <footer className={css.rodape}>
       <div className={`container ${css.grade}`}>
         <div className={css.marca}>
-          <div className={css.nome}>IDEA.</div>
+          <div className={css.nome}>iPEX.</div>
           <p className={css.linha}>
             Automação de tarefas de escritório, em português.
           </p>
@@ -55,7 +55,7 @@ export function Rodape() {
       </div>
 
       <div className={`container ${css.base}`}>
-        <span>© {new Date().getFullYear()} IDEA.</span>
+        <span>© {new Date().getFullYear()} iPEX.</span>
         <span>Feito no Brasil.</span>
       </div>
     </footer>
