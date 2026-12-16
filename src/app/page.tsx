@@ -1,6 +1,5 @@
 import { Cabecalho } from "@/componentes/Cabecalho";
 import { CaixaPergunta } from "@/componentes/CaixaPergunta";
-import { LogoIVE } from "@/componentes/Logo";
 import { Passo } from "@/componentes/Passo";
 import { Revela } from "@/componentes/Revela";
 import { Rodape } from "@/componentes/Rodape";
@@ -44,7 +43,7 @@ export default function Pagina() {
           <div className={css.palco}>
             <Esfera className={css.telaEsfera} />
             <div className={css.logoHero}>
-              <LogoIVE tamanho="clamp(34px, 7.5vw, 72px)" modo="uma-vez" />
+              <Marca altura="clamp(34px, 7.5vw, 72px)" />
             </div>
           </div>
 
@@ -76,7 +75,7 @@ export default function Pagina() {
               <Revela>
                 <p className="etiqueta">Quem é ive.?</p>
                 <h2 className="titulo">
-                  Quem é <span className="acento gradient-color">ive</span>?
+                  Quem é <Marca altura="0.75em" />?
                 </h2>
               </Revela>
 
