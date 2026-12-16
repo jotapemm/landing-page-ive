@@ -1,4 +1,5 @@
 import { enderecoDoIVE } from "@/lib/ive";
+import { IPEX_URL } from "@/lib/ipex";
 import { MarcaIpex } from "./MarcaIpex";
 import css from "./rodape.module.css";
 
@@ -31,7 +32,9 @@ export function Rodape() {
     <footer className={css.rodape}>
       <div className={`container ${css.grade}`}>
         <div className={css.marca}>
-          <div className={css.nome}><MarcaIpex /></div>
+          <div className={css.nome}>
+            <a href={IPEX_URL}><MarcaIpex /></a>
+          </div>
           <p className={css.linha}>
             Automação de tarefas de escritório, em português.
           </p>
