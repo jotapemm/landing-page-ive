@@ -5,7 +5,7 @@
  *
  * Tomou o lugar da galáxia (Galaxia.tsx segue no repositório, sem uso).
  * É o mesmo motor de partículas das outras telas — ver pontos.ts — e usa
- * o mesmo branco delas, de propósito: a identidade da IDEA é ponto branco
+ * o mesmo branco delas, de propósito: a identidade da iPEX é ponto branco
  * no escuro, e um disco em tons de fogo teria sido outra marca. O buraco
  * é preto e só; quem desenha a forma é a matéria em volta.
  *
