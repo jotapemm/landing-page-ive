@@ -24,11 +24,11 @@ const anton = Anton({
 });
 
 export const metadata: Metadata = {
-  title: "IDEA. — I.V.E",
+  title: "iPEX. — ive.",
   description:
-    "I.V.E é um modelo de IA que enxerga a sua tela, entende a tarefa do escritório e executa. Você acompanha cada passo e interrompe quando quiser.",
+    "ive. é um modelo de IA que enxerga a sua tela, entende a tarefa do escritório e executa. Você acompanha cada passo e interrompe quando quiser.",
   openGraph: {
-    title: "IDEA. — I.V.E",
+    title: "iPEX. — ive.",
     description:
       "Um modelo de IA capaz de te mostrar que seu tempo é mais precioso do que você mesmo imagina.",
     locale: "pt_BR",
