@@ -197,7 +197,7 @@ export function LogoIVE({
       className={classes}
       style={{ fontSize: typeof tamanho === "number" ? `${tamanho}px` : tamanho }}
       role="img"
-      aria-label="I.V.E"
+      aria-label="ive."
     >
       <div className="tira haste" />
       <div className="pingo">
