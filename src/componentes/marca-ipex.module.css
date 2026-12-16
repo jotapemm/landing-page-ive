@@ -1,0 +1,40 @@
+/*
+ * Medidas em `em`, tiradas da Archivo 800: altura das maiúsculas 0.69,
+ * haste 0.18, lateral do "ı" 0.05, avanço 0.288. O site oficial mede em
+ * tempo de execução; aqui a fonte é sempre a mesma, então ficam fixas.
+ */
+.marca {
+  display: inline-block;
+  font-family: var(--fonte-marca), "Archivo", sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--texto);
+}
+
+.haste,
+.pingo,
+.ponto {
+  display: inline-block;
+  width: 0.18em;
+  height: 0.18em;
+  background: #8257f5;
+}
+
+.haste {
+  height: 0.42em;
+  margin-left: 0.05em;
+  background: currentColor;
+}
+
+/* o pingo sobe até o topo do P, centrado sobre a haste */
+.pingo {
+  margin-left: -0.18em;
+  margin-right: 0.038em;
+  vertical-align: 0.51em;
+}
+
+.ponto {
+  margin-left: 0.076em;
+}
