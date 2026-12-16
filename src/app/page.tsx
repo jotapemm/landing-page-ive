@@ -10,6 +10,7 @@ import { Terra } from "@/componentes/telas/Terra";
 import { enderecoDoIVE } from "@/lib/ive";
 import css from "./pagina.module.css";
 import { BotaoIVE } from "@/componentes/BotaoIVE";
+import { Marca } from "@/componentes/Marca";
 
 const PASSOS = [
   {
@@ -73,9 +74,9 @@ export default function Pagina() {
 
             <div className={`container ${css.quemDentro}`}>
               <Revela>
-                <p className="etiqueta">Quem é I.V.E ?</p>
+                <p className="etiqueta">Quem é ive.?</p>
                 <h2 className="titulo">
-                  Quem é <span className="acento gradient-color">I.V.E</span>?
+                  Quem é <span className="acento gradient-color">ive</span>?
                 </h2>
               </Revela>
 
@@ -126,7 +127,7 @@ export default function Pagina() {
                 <p className="etiqueta">Alcance</p>
                 <h2 className="titulo">Um escritório de cada vez.</h2>
                 <p className={css.corpo}>
-                  O I.V.E começou resolvendo planilha, boleto e CNPJ de um
+                  A ive. começou resolvendo planilha, boleto e CNPJ de um
                   escritório contábil brasileiro. A tarefa muda de país, de
                   idioma e de setor. O jeito de resolver, não.
                 </p>
@@ -153,7 +154,7 @@ export default function Pagina() {
                 Ele responde, mostra o que fez e espera a sua ordem para o
                 resto.
               </p>
-              <BotaoIVE className={css.botaoGrande}>Teste a I.V.E <span aria-hidden="true">↗</span></BotaoIVE>
+              <BotaoIVE className={css.botaoGrande}>Teste a <Marca altura="1em" /> <span aria-hidden="true">↗</span></BotaoIVE>
             </Revela>
           </div>
         </section>
